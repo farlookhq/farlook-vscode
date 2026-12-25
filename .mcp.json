@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "farlook": {
+            "type": "http",
+            "url": "https://farlook.dev/v1/mcp",
+            "tools": [
+                "search",
+                "extract"
+            ]
+        }
+    }
+}

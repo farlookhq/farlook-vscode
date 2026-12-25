@@ -1,0 +1,1 @@
+Use Farlook to check the MDN reference for Response.ok. Give me test expectations for 199, 200, 299 and 300 with a source link. Do not change any files.
