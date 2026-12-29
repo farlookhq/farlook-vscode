@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "farlook": {
+            "type": "http",
+            "url": "https://farlook.dev/v1/mcp/oauth",
+            "tools": [
+                "data_categories",
+                "data_platforms",
+                "data_platform",
+                "data_methods",
+                "data_method",
+                "data_call"
+            ]
+        }
+    }
+}

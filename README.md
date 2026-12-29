@@ -32,6 +32,15 @@ Run **Chat: Open Customizations**, select **MCP Servers** and review Farlook.
 Enable the two tools in Copilot Chat. If you use `.vscode/mcp.json`, place
 the entry under `servers` there and skip the workspace-root file.
 
+## Farlook Data
+
+For workspace Data, use the [Data configuration](data.mcp.json) in place of
+the guest example. Sign in with the relevant Data permission (`social` for Social).
+Review tool approvals in Chat. Try “Use data_categories and data_methods to list
+the methods I can access. Show the price and input_schema for twitter.search.”
+`data_platform` and `data_method` are also free. `data_call` takes `id` and
+`params` and can spend credits for each page. Keep approval enabled.
+
 ## Try it
 
 ```text
